@@ -1,6 +1,7 @@
 {
   "dependencies": {
-    "@prisma/orm-postgres": "8.0.0-rc.23"
+    "@prisma/orm-postgres": "8.0.0-rc.23",
+    "jose": "^6.2.18"
   },
   "devDependencies": {
     "@hegeldev/hegel": "0.6.2",
