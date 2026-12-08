@@ -1,9 +1,10 @@
 {
   "tasks": {
     "dev": "deno run --allow-net --allow-env --allow-read --env-file=.env --watch src/index.ts",
-    "build": "deno check main.ts src/index.ts prisma.config.ts",
+    "build": "deno check main.ts src/index.ts src/prisma/seed.ts prisma.config.ts",
     "test": "deno test --allow-ffi --allow-read --allow-env main_test.ts src/",
     "test:integration": "deno test --allow-ffi --allow-read --allow-env --allow-net --env-file=.env tests/",
+    "admin:create": "deno run --allow-net --allow-env --allow-read --env-file=.env src/prisma/seed.ts",
     "contract:emit": "deno run -A --env-file=.env npm:prisma@8.0.0-rc.33 contract emit",
     "db:init": "deno run -A --env-file=.env npm:prisma@8.0.0-rc.33 db init",
     "db:update": "deno run -A --env-file=.env npm:prisma@8.0.0-rc.33 db update",

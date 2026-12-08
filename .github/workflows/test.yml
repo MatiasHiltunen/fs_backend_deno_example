@@ -3,7 +3,7 @@ name: Deno ja Hegel
 on:
   pull_request:
   push:
-    branches: [main, orm]
+    branches: [main, orm, feat/orm-hegel]
 
 permissions:
   contents: read
@@ -32,6 +32,7 @@ jobs:
       PGPASSWORD: hegel_test
       PGDATABASE: fs_backend_hegel
       PRISMA_DISABLE_TELEMETRY: 1
+      JWT_SECRET: ci-only-signing-key-never-use-in-production-123456
     steps:
       - uses: actions/checkout@v4
       - uses: denoland/setup-deno@v2
